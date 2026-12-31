@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny Tribes — a mini turn-based strategy game</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <h1 class="logo">Tiny Tribes</h1>
+      <div class="status">
+        <span id="turn-label">Turn 1</span>
+        <span id="player-label">Your turn</span>
+        <span id="stars-label">★ 5</span>
+      </div>
+      <button id="end-turn" class="primary">End Turn</button>
+    </header>
+
+    <main id="board">
+      <canvas id="game"></canvas>
+    </main>
+
+    <aside id="sidebar">
+      <div id="panel"></div>
+      <div id="message"></div>
+    </aside>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div class="overlay-card">
+      <h2 id="overlay-title">Victory!</h2>
+      <p id="overlay-text"></p>
+      <button id="overlay-button" class="primary">Play again</button>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
